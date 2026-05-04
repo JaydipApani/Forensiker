@@ -1,0 +1,12 @@
+# Ignore logs and dumps
+log/
+*.evtx
+*.json
+*.zip
+*.txt
+
+# Python
+__pycache__/
+*.pyc
+config.txt
+.env
